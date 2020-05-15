@@ -29,6 +29,6 @@ Consolidado de respuestas por pregunta en Excel.
 Detallado de resultados por participante (donde se pueda ver las respuestas de cada participante en cada pregunta, con su identificador.
 
 Horas por desarrollador
-1h
-1h
-4h
+- 1h
+- 1h
+- 4h
