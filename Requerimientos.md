@@ -36,3 +36,4 @@ Horas por desarrollador
 - 2h JC
 - 1.5h
 - 3h
+- 5h
