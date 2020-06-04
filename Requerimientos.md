@@ -40,3 +40,4 @@ Horas por desarrollador
 - 2.5h
 - 4h
 - 3.5h
+- 5h
